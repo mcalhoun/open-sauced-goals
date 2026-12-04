@@ -1,15 +1,15 @@
 [
   {
     "full_name": "vercel-labs/open-agents",
-    "stargazers_count": 5920,
-    "open_issues_count": 58,
-    "forks_count": 749
+    "stargazers_count": 5926,
+    "open_issues_count": 56,
+    "forks_count": 751
   },
   {
     "full_name": "JuliusBrussee/caveman",
-    "stargazers_count": 124000,
-    "open_issues_count": 126,
-    "forks_count": 7264
+    "stargazers_count": 124728,
+    "open_issues_count": 146,
+    "forks_count": 7306
   },
   {
     "full_name": "snarktank/antfarm",
@@ -26,20 +26,20 @@
   {
     "full_name": "workos/workos-go",
     "stargazers_count": 107,
-    "open_issues_count": 4,
+    "open_issues_count": 5,
     "forks_count": 35
   },
   {
     "full_name": "terramate-io/terramate",
-    "stargazers_count": 3648,
-    "open_issues_count": 101,
-    "forks_count": 130
+    "stargazers_count": 3649,
+    "open_issues_count": 102,
+    "forks_count": 131
   },
   {
     "full_name": "jwasham/coding-interview-university",
-    "stargazers_count": 365243,
-    "open_issues_count": 27,
-    "forks_count": 85286
+    "stargazers_count": 365381,
+    "open_issues_count": 29,
+    "forks_count": 85311
   },
   {
     "full_name": "test-summary/action",
@@ -49,21 +49,21 @@
   },
   {
     "full_name": "drizzle-team/drizzle-orm",
-    "stargazers_count": 36467,
-    "open_issues_count": 2099,
-    "forks_count": 1813
+    "stargazers_count": 36545,
+    "open_issues_count": 2104,
+    "forks_count": 1820
   },
   {
     "full_name": "palantir/policy-bot",
-    "stargazers_count": 1088,
-    "open_issues_count": 132,
-    "forks_count": 176
+    "stargazers_count": 1090,
+    "open_issues_count": 135,
+    "forks_count": 177
   },
   {
     "full_name": "shadcn-ui/ui",
-    "stargazers_count": 129547,
-    "open_issues_count": 1746,
-    "forks_count": 11434
+    "stargazers_count": 129911,
+    "open_issues_count": 1736,
+    "forks_count": 11469
   },
   {
     "full_name": "darccio/mergo",
@@ -79,15 +79,15 @@
   },
   {
     "full_name": "gruntwork-io/terragrunt",
-    "stargazers_count": 9944,
-    "open_issues_count": 201,
+    "stargazers_count": 9952,
+    "open_issues_count": 222,
     "forks_count": 1254
   },
   {
     "full_name": "aws-powertools/powertools-lambda-typescript",
-    "stargazers_count": 1795,
-    "open_issues_count": 46,
-    "forks_count": 215
+    "stargazers_count": 1797,
+    "open_issues_count": 51,
+    "forks_count": 218
   },
   {
     "full_name": "DataDog/agent-github-action",
@@ -97,9 +97,9 @@
   },
   {
     "full_name": "remoteintech/remote-jobs",
-    "stargazers_count": 41231,
-    "open_issues_count": 14,
-    "forks_count": 3980
+    "stargazers_count": 41342,
+    "open_issues_count": 15,
+    "forks_count": 3987
   },
   {
     "full_name": "mathieudutour/timezone-butler",
@@ -117,18 +117,18 @@
     "full_name": "dzharii/awesome-typescript",
     "stargazers_count": 5109,
     "open_issues_count": 3,
-    "forks_count": 496
+    "forks_count": 497
   },
   {
     "full_name": "enaqx/awesome-react",
-    "stargazers_count": 75451,
-    "open_issues_count": 52,
-    "forks_count": 7691
+    "stargazers_count": 75472,
+    "open_issues_count": 54,
+    "forks_count": 7694
   },
   {
     "full_name": "ansible/ansible",
-    "stargazers_count": 71642,
-    "open_issues_count": 896,
-    "forks_count": 24369
+    "stargazers_count": 71740,
+    "open_issues_count": 899,
+    "forks_count": 24375
   }
 ]
